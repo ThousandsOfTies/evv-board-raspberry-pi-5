@@ -1,4 +1,4 @@
-# gar-board-raspberry-pi-5
+# evv-board-raspberry-pi-5
 
 Raspberry Pi 5をProductへ組み込むための独立した基板リポジトリです。
 `board.json`がプロファイルを示し、`profiles/raspberry-pi-os-arm64.json`が
